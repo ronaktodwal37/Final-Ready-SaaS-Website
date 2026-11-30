@@ -19,7 +19,7 @@ export default function FAQAccordion({ items }) {
                 className="flex w-full items-center justify-between gap-4 text-left font-semibold text-deepNavy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brandViolet"
                 aria-expanded={isOpen}
                 aria-controls={answerId}
-                {/* onClick={() => setOpenIndex(isOpen ? null : index)} */}
+                onClick={() => setOpenIndex(isOpen ? null : index)} 
               >
                 <span>{item.q}</span>
                 <ChevronDown className={`h-5 w-5 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`} aria-hidden="true" />

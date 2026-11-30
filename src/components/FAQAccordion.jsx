@@ -1,5 +1,5 @@
 import { useId, useState } from "react";
-// import { ChevronDown } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 // import { AnimatePresence, motion } from "framer-motion";
 
 export default function FAQAccordion({ items }) {

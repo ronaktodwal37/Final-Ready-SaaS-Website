@@ -2,7 +2,7 @@
 // import { ChevronDown, Search } from "lucide-react";
 // import { useMemo, useState } from "react";
 // import { CTASection, Eyebrow } from "../components/UI";
-import { faqGroups } from "../data/content";
+// import { faqGroups } from "../data/content";
 
 export default function FAQ() {
   const [query, setQuery] = useState("");

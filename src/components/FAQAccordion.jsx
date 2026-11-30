@@ -9,7 +9,7 @@ export default function FAQAccordion({ items }) {
   return (
     <div className="space-y-3">
       {items.map((item, index) => {
-        const isOpen = openIndex === index;
+        // const isOpen = openIndex === index;
         const answerId = `${panelId}-answer-${index}`;
         return (
           <div key={`${item.q}-${index}`} className="rounded-xl border border-gray-200 bg-white px-5 py-4">

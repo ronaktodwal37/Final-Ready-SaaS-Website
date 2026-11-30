@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 
 export default function FAQAccordion({ items }) {
   const [openIndex, setOpenIndex] = useState(null);
-  // const panelId = useId();
+  const panelId = useId();
 
   return (
     <div className="space-y-3">

@@ -19,7 +19,7 @@ export default function FAQ() {
         .filter((group) => group.items.length),
     [query],
   );
-  const count = groups.reduce((sum, group) => sum + group.items.length, 0);
+  // const count = groups.reduce((sum, group) => sum + group.items.length, 0);
   return (
     <>
       <section className="page-hero compact-hero">

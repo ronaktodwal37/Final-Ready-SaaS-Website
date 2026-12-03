@@ -29,7 +29,7 @@ export default function MainLayout() {
     // document.title = titles[location.pathname] || "Page not found — FlowPilot";
     // let meta = document.querySelector('meta[name="description"]');
     if (!meta) {
-      meta = document.createElement("meta");
+      // meta = document.createElement("meta");
       meta.name = "description";
       document.head.appendChild(meta);
     }

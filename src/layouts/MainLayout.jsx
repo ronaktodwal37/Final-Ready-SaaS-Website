@@ -5,7 +5,7 @@
 // import Footer from "../components/Footer";
 
 export default function MainLayout() {
-  const location = useLocation();
+  // const location = useLocation();
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
     const titles = {

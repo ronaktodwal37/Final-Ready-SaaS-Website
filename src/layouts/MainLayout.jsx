@@ -34,7 +34,7 @@ export default function MainLayout() {
       document.head.appendChild(meta);
     }
     meta.content =
-      // descriptions[location.pathname] || "The requested FlowPilot page could not be found.";
+      descriptions[location.pathname] || "The requested FlowPilot page could not be found.";
   }, [location.pathname]);
 
   return (

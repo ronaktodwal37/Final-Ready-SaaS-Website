@@ -31,7 +31,7 @@ export default function MainLayout() {
     if (!meta) {
       meta = document.createElement("meta");
       meta.name = "description";
-      // document.head.appendChild(meta);
+      document.head.appendChild(meta);
     }
     meta.content =
       // descriptions[location.pathname] || "The requested FlowPilot page could not be found.";

@@ -13,7 +13,7 @@ export default function MainLayout() {
       // "/features": "Features — FlowPilot",
       "/pricing": "Pricing — FlowPilot",
       // "/about": "About — FlowPilot",
-      "/faq": "FAQ — FlowPilot",
+      // "/faq": "FAQ — FlowPilot",
       // "/contact": "Request a demo — FlowPilot",
     };
     const descriptions = {

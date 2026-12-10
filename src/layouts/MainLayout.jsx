@@ -14,7 +14,7 @@ export default function MainLayout() {
       "/pricing": "Pricing — FlowPilot",
       // "/about": "About — FlowPilot",
       "/faq": "FAQ — FlowPilot",
-      "/contact": "Request a demo — FlowPilot",
+      // "/contact": "Request a demo — FlowPilot",
     };
     const descriptions = {
       "/": "Bring projects, people, automation, and productivity analytics together with FlowPilot.",

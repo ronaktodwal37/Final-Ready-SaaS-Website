@@ -12,7 +12,7 @@ export default function MainLayout() {
       "/": "FlowPilot — Workflows, reimagined",
       "/features": "Features — FlowPilot",
       "/pricing": "Pricing — FlowPilot",
-      // "/about": "About — FlowPilot",
+      "/about": "About — FlowPilot",
       "/faq": "FAQ — FlowPilot",
       // "/contact": "Request a demo — FlowPilot",
     };

@@ -11,7 +11,7 @@ export default function MainLayout() {
     const titles = {
       // "/": "FlowPilot — Workflows, reimagined",
       // "/features": "Features — FlowPilot",
-      "/pricing": "Pricing — FlowPilot",
+      // "/pricing": "Pricing — FlowPilot",
       // "/about": "About — FlowPilot",
       // "/faq": "FAQ — FlowPilot",
       // "/contact": "Request a demo — FlowPilot",

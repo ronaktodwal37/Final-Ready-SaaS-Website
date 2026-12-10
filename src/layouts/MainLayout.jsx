@@ -10,7 +10,7 @@ export default function MainLayout() {
     window.scrollTo({ top: 0, behavior: "instant" });
     const titles = {
       // "/": "FlowPilot — Workflows, reimagined",
-      "/features": "Features — FlowPilot",
+      // "/features": "Features — FlowPilot",
       "/pricing": "Pricing — FlowPilot",
       "/about": "About — FlowPilot",
       "/faq": "FAQ — FlowPilot",

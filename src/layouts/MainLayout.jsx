@@ -9,7 +9,7 @@ export default function MainLayout() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "instant" });
     const titles = {
-      "/": "FlowPilot — Workflows, reimagined",
+      // "/": "FlowPilot — Workflows, reimagined",
       "/features": "Features — FlowPilot",
       "/pricing": "Pricing — FlowPilot",
       "/about": "About — FlowPilot",

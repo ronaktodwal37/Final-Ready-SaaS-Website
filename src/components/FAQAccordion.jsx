@@ -3,7 +3,7 @@ import { useId, useState } from "react";
 // import { AnimatePresence, motion } from "framer-motion";
 
 export default function FAQAccordion({ items }) {
-  const [openIndex, setOpenIndex] = useState(null);
+  // const [openIndex, setOpenIndex] = useState(null);
   const panelId = useId();
 
   return (
